@@ -1,4 +1,4 @@
-# Cross-Platform AR Viewer for Mobile
+#AR Viewer for Mobile
 
 A versatile and user-friendly Augmented Reality (AR) application built with Unity and ARCore. This project allows users to scan their environment, detect flat surfaces, and place custom 3D models (`.glb` / `.gltf` format) directly from their Android device's local storage.
 
@@ -81,7 +81,7 @@ Alternatively, you can click **Build** to generate the `.apk` file and transfer 
 
 ---
 
-# Cross-Platform AR Viewer for Mobile (Türkçe)
+#AR Viewer for Mobile (Türkçe)
 
 Unity ve ARCore ile geliştirilmiş, çok yönlü ve kullanımı kolay bir Artırılmış Gerçeklik (AR) uygulaması. Bu proje, kullanıcıların çevrelerini taramasına, düz yüzeyleri (zemin, masa vb.) tespit etmesine ve doğrudan Android cihazlarının yerel depolama alanından özel 3D modelleri (`.glb` / `.gltf` formatında) yerleştirmesine olanak tanır.
 
